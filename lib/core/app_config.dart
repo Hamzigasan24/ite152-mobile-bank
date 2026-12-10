@@ -15,6 +15,16 @@ class AppConfig {
     defaultValue: 'http://10.0.2.2:8000',
   );
 
+  static const String metricsAuthToken = String.fromEnvironment(
+    'METRICS_AUTH_TOKEN',
+    defaultValue: 'prod-metrics-token',
+  );
+
+  static const String themeMode = String.fromEnvironment(
+    'THEME_MODE',
+    defaultValue: 'light',
+  );
+
   static const String _privacyPolicyOverride = String.fromEnvironment(
     'PRIVACY_POLICY_URL',
   );
